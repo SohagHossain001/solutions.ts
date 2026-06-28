@@ -1,0 +1,11 @@
+2.
+function reverseString(str: string): string 
+{
+let reversed = "";
+for (const char of str) 
+{
+reversed = char + reversed;
+}
+return reversed;
+}
+

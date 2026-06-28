@@ -1,0 +1,14 @@
+3.
+function checkType(value: StringOrNumber): string 
+{
+if (typeof value === "string") 
+{
+ return "String";
+}
+
+  if (typeof value === "number") 
+{
+ return "Number";
+ }
+  return "";
+}

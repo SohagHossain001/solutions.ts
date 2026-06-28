@@ -1,0 +1,19 @@
+5.
+
+interface Book 
+{
+title: string;
+author: string;
+publishedYear: number;
+}
+
+function toggleReadStatus(book: Book) 
+
+{
+  return 
+{
+...book,
+isRead: true,
+  };
+}
+
